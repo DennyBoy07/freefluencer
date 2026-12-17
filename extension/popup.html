@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+body { font-family: sans-serif; width: 340px; padding: 12px; margin: 0; }
+h1 { font-size: 16px; margin: 0 0 8px; }
+input, button { font-size: 13px; padding: 6px; }
+input { width: 210px; }
+button { cursor: pointer; }
+#status { font-size: 12px; color: #555; margin: 6px 0; }
+.result { border-top: 1px solid #ddd; padding: 6px 0; font-size: 13px; }
+.result b { font-size: 14px; }
+small { color: #555; }
+</style>
+</head>
+<body>
+<h1>Freefluencer</h1>
+<p>Free, local influencer search — talks to your dashboard at
+<code>127.0.0.1:8765</code>.</p>
+<input id="q" type="text" placeholder="US kitchen gadget creators, 10K-300K">
+<button id="go">Search</button>
+<div id="status">Start the dashboard first: <code>python -m freefluencer web</code></div>
+<div id="results"></div>
+<script src="popup.js"></script>
+</body>
+</html>
